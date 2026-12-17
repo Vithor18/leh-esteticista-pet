@@ -1,0 +1,10 @@
+Leh Esteticista Pet - PWA
+
+1. Publique TODOS os arquivos desta pasta juntos em um site HTTPS (por exemplo, GitHub Pages ou Netlify). Abrir index.html via file:// nao permite instalar como PWA.
+2. No Motorola Moto G84, abra o endereco HTTPS no Google Chrome.
+3. No menu de tres pontos, escolha Instalar app (ou Adicionar a tela inicial).
+4. Abra pelo icone Leh Pet. Depois do primeiro acesso online, as telas principais funcionam offline.
+5. Os dados sao armazenados localmente no navegador e podem ser perdidos ao limpar dados do site. Use o menu Backup para exportar regularmente.
+6. O envio de mensagens WhatsApp e manual e requer internet.
+
+ATENCAO: se voce usou a versao HTML anterior em arquivo local, os dados nao migram automaticamente para o endereco HTTPS. Exporte o backup na versao anterior e restaure no PWA.
